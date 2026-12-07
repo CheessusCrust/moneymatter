@@ -14,6 +14,7 @@ export enum PAYMENT_TYPES {
   mobilePayment = 'mobilePayment',
   creditCard = 'creditCard',
   debitCard = 'debitCard',
+  giroAccount = 'giroAccount',
 }
 
 /**

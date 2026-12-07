@@ -126,6 +126,7 @@
       "mobilePayment": "Mobile payment",
       "voucher": "Voucher",
       "webPayment": "Web payment",
+      "giroAccount": "Checking account",
       "none": "None"
     },
     "vehicleClasses": {

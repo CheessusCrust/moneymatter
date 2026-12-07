@@ -107,6 +107,7 @@
       "mobilePayment": "Mobiles Bezahlen",
       "voucher": "Gutschein",
       "webPayment": "Web-Zahlung",
+      "giroAccount": "Girokonto",
       "none": "Keine"
     },
     "vehicleClasses": {

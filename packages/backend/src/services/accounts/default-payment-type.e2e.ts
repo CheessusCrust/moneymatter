@@ -25,6 +25,15 @@ describe('Account default payment type', () => {
       );
     });
 
+    it('accepts the giro account payment type', async () => {
+      const account = await createAccountWithDefault({ defaultPaymentType: PAYMENT_TYPES.giroAccount });
+
+      expect(account.defaultPaymentType).toBe(PAYMENT_TYPES.giroAccount);
+      expect((await helpers.getAccount({ id: account.id, raw: true })).defaultPaymentType).toBe(
+        PAYMENT_TYPES.giroAccount,
+      );
+    });
+
     it('sets, keeps and clears the default on update', async () => {
       const account = await createAccountWithDefault({});
 
@@ -94,6 +103,17 @@ describe('Account default payment type', () => {
       });
 
       expect(tx.paymentType).toBe(PAYMENT_TYPES.voucher);
+    });
+
+    it('lets a giro-account default become the transaction payment type', async () => {
+      const account = await createAccountWithDefault({ defaultPaymentType: PAYMENT_TYPES.giroAccount });
+
+      const [tx] = await helpers.createTransaction({
+        payload: helpers.buildTransactionPayload({ accountId: account.id, paymentType: undefined }),
+        raw: true,
+      });
+
+      expect(tx.paymentType).toBe(PAYMENT_TYPES.giroAccount);
     });
   });
 });

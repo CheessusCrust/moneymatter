@@ -22,6 +22,7 @@ export const VERBOSE_PAYMENT_TYPES: VerbosePaymentType[] = [
   { value: PAYMENT_TYPES.mobilePayment, label: 'common.paymentTypes.mobilePayment' },
   { value: PAYMENT_TYPES.voucher, label: 'common.paymentTypes.voucher' },
   { value: PAYMENT_TYPES.webPayment, label: 'common.paymentTypes.webPayment' },
+  { value: PAYMENT_TYPES.giroAccount, label: 'common.paymentTypes.giroAccount' },
 ];
 
 export type NullablePaymentTypeOption = {
