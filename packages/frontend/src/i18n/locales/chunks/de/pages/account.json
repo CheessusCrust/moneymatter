@@ -33,7 +33,8 @@
           "writeAll": "Kann Transaktionen bearbeiten",
           "manage": "Kann verwalten"
         },
-        "projectedBalance": "Prognostizierter Saldo {amount} · {count} geplanter Eintrag bis {date} | Prognostizierter Saldo {amount} · {count} geplante Einträge bis {date}"
+        "projectedBalance": "Prognostizierter Saldo {amount} · {count} geplanter Eintrag bis {date} | Prognostizierter Saldo {amount} · {count} geplante Einträge bis {date}",
+        "setValue": "Wert festlegen"
       },
       "balanceAdjustmentDialog": {
         "title": "Kontostand anpassen",
@@ -97,7 +98,9 @@
         "deleteConfirm": "Möchtest du dieses Konto wirklich löschen?",
         "noTransactions": "Du hast keine verknüpften Transaktionen.",
         "accountNameLabel": "Kontoname (zum Kopieren klicken)",
-        "removePortfolioTransfers": "Auch mit diesem Konto verknüpfte Portfolio-Einzahlungsdatensätze löschen"
+        "removePortfolioTransfers": "Auch mit diesem Konto verknüpfte Portfolio-Einzahlungsdatensätze löschen",
+        "securedLoans": "Dieses Konto sichert {count} Kredit. Der bleibt erhalten, aber ohne die Verknüpfung. | Dieses Konto sichert {count} Kredite. Sie bleiben erhalten, aber ohne die Verknüpfung.",
+        "securedLoansLoadError": "Kredite mit diesem Konto als Sicherheit konnten nicht geprüft werden. Bestehende bleiben, aber ohne die Verknüpfung."
       },
       "archive": {
         "title": "Konto archivieren",
@@ -308,6 +311,145 @@
           "cancelSuccess": "Einladung storniert.",
           "cancelError": "Einladung konnte nicht storniert werden."
         }
+      },
+      "valueChart": {
+        "title": "Wertverlauf",
+        "ariaLabel": "Diagramm mit dem Wertverlauf des Kontos",
+        "tooltipValue": "Wert",
+        "ranges": {
+          "3m": "3 M",
+          "1y": "1 J.",
+          "5y": "5 J.",
+          "all": "Gesamt"
+        }
+      },
+      "setValueDialog": {
+        "title": "Wert festlegen",
+        "newBalance": "Wert",
+        "enterTargetBalance": "Gib den Wert ein",
+        "effectiveDate": "Stand",
+        "valueHint": "Das ist der Wert am Ende des gewählten Tages. Die Änderung gegenüber dem vorherigen Wert wird automatisch berechnet.",
+        "successNotification": "Wert gespeichert",
+        "errorNotification": "Der Wert konnte nicht gespeichert werden"
+      },
+      "valueCard": {
+        "title": "Aktueller Wert",
+        "setValue": "Wert festlegen"
+      },
+      "valuationHistory": {
+        "title": "Wertentwicklung",
+        "firstValue": "Erster Wert",
+        "singleValueHint": "Setze einen neuen Wert, wenn er sich ändert – die Differenz erscheint hier.",
+        "empty": "Noch keine Werte festgelegt",
+        "delete": "Wert löschen",
+        "deleteTitle": "Diesen Wert löschen?",
+        "deleteDescription": "Der Kontowert wird neu aus den verbleibenden Werten berechnet.",
+        "deleteConfirm": "Löschen",
+        "deleteSuccess": "Wert gelöscht",
+        "deleteError": "Der Wert konnte nicht gelöscht werden",
+        "loadError": "Die Wertentwicklung konnte nicht geladen werden."
+      },
+      "asset": {
+        "gain": {
+          "title": "Gewinn",
+          "since": "Gewinn seit {date}",
+          "vsTotalCost": "vs. Gesamtkosten",
+          "vsPurchasePrice": "vs. Kaufpreis"
+        },
+        "equity": {
+          "yoursShare": "{pct} eigen",
+          "owed": "{amount} offen"
+        },
+        "worth": {
+          "title": "Wert",
+          "asOf": "Stand vom {date}"
+        },
+        "purchase": {
+          "title": "Kauf",
+          "detailsTitle": "Kaufdetails",
+          "edit": "Bearbeiten",
+          "price": "Kaufpreis",
+          "otherCosts": "Andere Anschaffungskosten",
+          "add": "Hinzufügen",
+          "totalCost": "Gesamtkosten",
+          "bought": "Gekauft",
+          "boughtValue": "{date}, {relative}",
+          "empty": "Füge hinzu, was du bezahlt hast, um den Gewinn zu sehen. Es ändert weder den Wert noch deine Salden.",
+          "addDetails": "Kaufdetails hinzufügen",
+          "dialogTitle": "Kauf bearbeiten",
+          "saveSuccess": "Kaufdetails gespeichert",
+          "saveError": "Die Kaufdetails konnten nicht gespeichert werden"
+        },
+        "menu": {
+          "editPurchase": "Kauf bearbeiten",
+          "editLink": "Verknüpfung bearbeiten",
+          "settings": "Einstellungen"
+        }
+      },
+      "linkedLoans": {
+        "title": "Kredite",
+        "equity": "Eigenkapital",
+        "owed": "Offen",
+        "loanToValue": "Kredit zu Wert",
+        "terms": {
+          "rate": "Zinssatz",
+          "monthly": "Monatlich",
+          "payoff": "Abbezahlt am"
+        },
+        "loadError": "Die verknüpften Kredite konnten nicht geladen werden",
+        "linkLoan": "Kredit verknüpfen",
+        "empty": "Keine Kredite verknüpft. Verknüpfe einen, um zu sehen, wie viel davon dir gehört.",
+        "manage": "Verwalten",
+        "unlink": "Trennen",
+        "unlinkLoan": "{loan} trennen",
+        "unlinkTitle": "{loan} trennen?",
+        "unlinkDescription": "Der Kredit bleibt, wie er ist. Er sichert {asset} nur nicht mehr.",
+        "unlinkSuccess": "Kredit getrennt",
+        "unlinkError": "Der Kredit konnte nicht getrennt werden",
+        "linkDialog": {
+          "title": "Kredit mit {asset} verknüpfen",
+          "description": "Ein Kredit sichert einen Vermögenswert. Ein Vermögenswert kann mehrere Kredite haben.",
+          "notLinked": "Nicht verknüpft",
+          "linkedHere": "Hier bereits verknüpft",
+          "securesOther": "Sichert {asset}",
+          "moveNote": "{loan} sichert {asset}. Beim Verknüpfen hier wird die Verknüpfung mit {asset} entfernt.",
+          "moveAndLink": "Verschieben und verknüpfen",
+          "link": "Verknüpfen",
+          "createLoan": "Neuen Kredit erstellen",
+          "noLoans": "Du hast noch keine Kredite.",
+          "success": "Kredit verknüpft",
+          "error": "Der Kredit konnte nicht verknüpft werden"
+        }
+      },
+      "linkedTransactions": {
+        "title": "Einnahmen und Ausgaben",
+        "empty": "Verknüpfe Einnahmen oder Ausgaben zu diesem Vermögenswert über das Transaktionsformular. Ihre Summen erscheinen hier.",
+        "emptyTitle": "Keine verknüpften Transaktionen in diesem Zeitraum",
+        "loadError": "Die verknüpften Transaktionen konnten nicht geladen werden",
+        "loadingMore": "Weitere Transaktionen werden geladen…",
+        "periods": {
+          "currentMonth": "Aktueller Monat",
+          "last12Months": "Letzte 12 Monate",
+          "thisYear": "Dieses Jahr",
+          "previousYear": "Vorjahr",
+          "last5Years": "Letzte 5 Jahre",
+          "allTime": "Gesamter Zeitraum"
+        },
+        "in": "Ein",
+        "out": "Aus",
+        "net": "Netto",
+        "note": "In {currency}, umgerechnet nach dem Wechselkurs der jeweiligen Transaktion. Kreditzahlungen werden beim Kredit geführt.",
+        "notCounted": "{count} nicht mitgerechnet: {amount} | {count} nicht mitgerechnet: {amount}",
+        "plannedTag": "Geplant",
+        "notCountedTag": "Nicht mitgerechnet",
+        "rowActions": "Aktionen für die Transaktion",
+        "openTransaction": "Transaktion öffnen",
+        "countIn": "Ein- und Ausgaben anrechnen",
+        "countInHint": "Nur für die Gesamtsummen dieses Vermögenswerts",
+        "unlinkFrom": "Von {asset} trennen",
+        "countedUpdated": "Transaktion aktualisiert",
+        "unlinked": "Transaktion getrennt",
+        "updateError": "Die Transaktion konnte nicht aktualisiert werden"
       }
     },
     "vehicleDetails": {
@@ -366,7 +508,8 @@
         "deleteDescription": "Das Entfernen dieser Anpassung verankert die Abschreibung neu beim vorherigen Wert (oder beim Originalkauf, falls keiner vorhanden ist). Die zugehörige Transaktion wird in den Papierkorb verschoben, wo du sie 30 Tage lang wiederherstellen kannst.",
         "deleteConfirm": "Löschen",
         "deleteSuccess": "Anpassung entfernt und zugehörige Transaktion in den Papierkorb verschoben",
-        "deleteError": "Anpassung konnte nicht entfernt werden"
+        "deleteError": "Anpassung konnte nicht entfernt werden",
+        "loadError": "Der Anpassungsverlauf konnte nicht geladen werden."
       },
       "sections": {
         "vehicle": "Fahrzeug",

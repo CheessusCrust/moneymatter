@@ -19,7 +19,14 @@
     "initialBalanceOnlySystem": "Der Startsaldo kann nur für manuelle Konten geändert werden",
     "initialAndCurrentBalanceTogether": "Startsaldo und aktueller Saldo können nicht in derselben Anfrage geändert werden",
     "onlySystemAccountsCanBeLinked": "Nur manuell erstellte Konten können mit einer Bankverbindung verknüpft werden.",
-    "bankLinkImportStillRunning": "Ein Import läuft noch. Warte, bis er abgeschlossen ist, bevor du ein Bankkonto verknüpfst, die Verknüpfung aufhebst, es archivierst oder trennst. Falls der Import abgebrochen wurde, wird diese Sperre 3 Stunden nach Importstart automatisch aufgehoben."
+    "bankLinkImportStillRunning": "Ein Import läuft noch. Warte, bis er abgeschlossen ist, bevor du ein Bankkonto verknüpfst, die Verknüpfung aufhebst, es archivierst oder trennst. Falls der Import abgebrochen wurde, wird diese Sperre 3 Stunden nach Importstart automatisch aufgehoben.",
+    "valueTrackedUseSetValue": "Der Wert dieses Kontos ändert sich nur über die Option \"Wert festlegen\".",
+    "purchaseFieldsAssetOnly": "Kaufdetails können nur bei Vermögenswertkonten festgelegt werden.",
+    "assetCategoryImmutable": "Ein Konto kann nicht zu oder von einem Vermögenswertkonto geändert werden.",
+    "valueTrackedBankLinkNotAllowed": "Vermögenswertkonten können nicht mit einer Bank verbunden werden.",
+    "valuationDateTooEarly": "Für ein Datum vor dem 01.01.2000 kann kein Wert festgelegt werden.",
+    "valuationDateInFuture": "Für ein zukünftiges Datum kann kein Wert festgelegt werden.",
+    "valueTrackedNegativeValue": "Der Wert eines Vermögenswerts kann nicht negativ sein."
   },
   "balanceAdjustment": {
     "defaultNote": "Kontostandsanpassung",
@@ -34,7 +41,8 @@
     "parentGroupCycle": "Eine Gruppe kann nicht in sich selbst oder in eine ihrer eigenen Untergruppen platziert werden.",
     "parentGroupDoesNotExist": "Übergeordnete Gruppe existiert nicht.",
     "accountNotFound": "Konto mit dieser ID wurde nicht gefunden.",
-    "accountGroupNotFound": "Kontengruppe mit dieser ID wurde nicht gefunden."
+    "accountGroupNotFound": "Kontengruppe mit dieser ID wurde nicht gefunden.",
+    "valueTrackedAccountNotAllowed": "Vermögenswertkonten können nicht zu Kontogruppen hinzugefügt werden."
   },
   "categories": {
     "notFound": "Kategorie mit der angegebenen ID existiert nicht.",
@@ -153,7 +161,9 @@
         "title": "Einige Kartenzahlungen wurden noch nicht abgewickelt",
         "message_one": "1 Transaktion ist seit über einer Woche ausstehend. Überprüfe sie bei deiner Bank, damit dein Kontostand korrekt bleibt.",
         "message_other": "{{count}} Transaktionen sind seit über einer Woche ausstehend. Überprüfe sie bei deiner Bank, damit dein Kontostand korrekt bleibt."
-      }
+      },
+      "assetConflict": "Die ausgewählten Transaktionen sind mit unterschiedlichen Vermögenswerten oder Fahrzeugen verknüpft. Gleiche ihre Verknüpfungen ab, bevor du sie zusammenführst.",
+      "assetSurvivorNotAllowed": "Die Transaktion, die du behalten möchtest, ist eine Umbuchung ohne Bargeldbewegung oder Teil einer Mehrkontenzahlung – daher kann sie nicht mit einem Vermögenswert oder Fahrzeug verknüpft werden. Behalte eine andere Transaktion oder entferne zuerst die Verknüpfung."
     },
     "trash": {
       "paymentNotTrashable": "Entferne es zuerst von der Zahlung, um es zu löschen.",
@@ -165,7 +175,13 @@
     "plannedConfirmedNotification": {
       "title_one": "{{count}} geplanter Eintrag bestätigt",
       "title_other": "{{count}} geplante Einträge bestätigt"
-    }
+    },
+    "linkValuationNotAllowed": "Eine Bewertung kann nicht als Umbuchung verknüpft werden.",
+    "valuationReadonlyFields": "Betrag, Typ, Konto, Datum und Planstatus einer Bewertung können nicht geändert werden. Setze den Wert stattdessen erneut für sein Datum fest.",
+    "assetAccountReadonly": "Ein Vermögenswert nimmt keine Einnahmen, Ausgaben oder Umbuchungen an. Sein Wert ändert sich nur über das Festlegen eines Werts.",
+    "linkedAssetInvalid": "Eine Transaktion kann nur mit einem eigenen Vermögenswert- oder Fahrzeugkonto verknüpft werden.",
+    "assetTotalsFlagNeedsLink": "Nur eine Transaktion, die mit einem Vermögenswert verknüpft ist, kann von den Ein- und Ausgabesummen des Vermögenswerts ausgenommen werden.",
+    "linkedAssetTransferNotAllowed": "Nur eine Einnahme oder Ausgabe kann mit einem Vermögenswert oder Fahrzeug verknüpft werden."
   },
   "budgets": {
     "budgetNotFound": "Tracker nicht gefunden",
@@ -331,7 +347,8 @@
     "unlinkPaymentNotFound": "Kreditrückzahlung nicht gefunden.",
     "unlinkPaymentInvalidSelection": "Diese Transaktion ist keine Tilgung für diesen Kredit.",
     "correctionAsOfBeforeStartDate": "Das Datum für \"Saldo zum\" darf nicht vor dem Startdatum des Kredits liegen.",
-    "correctionOverpay": "Dieser Saldo ist zu niedrig: Du hast ab dem {{asOfDate}} bereits Zahlungen in Höhe von {{paymentsTotal}} erfasst, wodurch der Kredit um {{overpayAmount}} überzahlt wäre. Gib einen höheren Saldo oder ein späteres Datum ein."
+    "correctionOverpay": "Dieser Saldo ist zu niedrig: Du hast ab dem {{asOfDate}} bereits Zahlungen in Höhe von {{paymentsTotal}} erfasst, wodurch der Kredit um {{overpayAmount}} überzahlt wäre. Gib einen höheren Saldo oder ein späteres Datum ein.",
+    "securedByInvalidAccount": "Ein Kredit kann nur durch ein eigenes Vermögenswertkonto oder Fahrzeugkonto gesichert werden."
   },
   "errors": {
     "connectionNotFound": "Verbindung nicht gefunden",

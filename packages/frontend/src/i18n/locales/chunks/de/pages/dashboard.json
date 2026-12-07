@@ -4,7 +4,21 @@
       "customize": "Anpassen",
       "addWidgets": "Widgets hinzufügen",
       "emptyState": "Klicke auf Anpassen, um Widgets hinzuzufügen",
-      "removeWidget": "Widget entfernen"
+      "removeWidget": "Widget entfernen",
+      "layout": {
+        "density": "Dichte",
+        "densityTight": "Eng",
+        "densityCompact": "Kompakt",
+        "densityStandard": "Standard",
+        "whenMoving": "Wenn du ein Widget verschiebst",
+        "placementStack": "Nach oben stapeln",
+        "placementStackHint": "Widgets gleiten nach oben und füllen Lücken",
+        "placementFree": "Frei platzieren",
+        "placementFreeHint": "Widgets bleiben, wo du sie ablegst",
+        "recommended": "Empfohlen",
+        "resetSizes": "Größen zurücksetzen",
+        "resetSizesHint": "Setzt jedes Widget auf seine Standardgröße zurück"
+      }
     },
     "widgets": {
       "common": {
@@ -20,7 +34,8 @@
           "portfolios": "Portfolios",
           "ventures": "Beteiligungen",
           "vehicles": "Fahrzeuge",
-          "loans": "Kredite"
+          "loans": "Kredite",
+          "realAssets": "Reale Vermögenswerte"
         },
         "tooltip": {
           "accounts": "Konten:",
@@ -28,7 +43,8 @@
           "total": "Gesamt:",
           "ventures": "Beteiligungen:",
           "vehicles": "Fahrzeuge:",
-          "loans": "Kredite:"
+          "loans": "Kredite:",
+          "realAssets": "Reale Vermögenswerte:"
         },
         "today": "Heute",
         "vsPreviousPeriod": "gegenüber vorherigem Zeitraum",
@@ -37,7 +53,8 @@
           "portfolios": "Portfolios",
           "priceDrivenChange": "Preisbedingte Änderung – Transaktionsdetails demnächst verfügbar",
           "noSignificantTransactions": "Keine wesentlichen Transaktionen für dieses Datum.",
-          "seeAllTransactions": "Alle Transaktionen anzeigen"
+          "seeAllTransactions": "Alle Transaktionen anzeigen",
+          "realAssets": "Reale Vermögenswerte"
         },
         "spikeSettings": {
           "showMarkers": "Marker anzeigen",
@@ -214,7 +231,8 @@
           "ventures": "Beteiligungen",
           "vehicles": "Fahrzeuge",
           "loans": "Kredite",
-          "creditAndOverdrafts": "Kredite & Dispos"
+          "creditAndOverdrafts": "Kredite & Dispos",
+          "realAssets": "Reale Vermögenswerte"
         }
       },
       "spendingPace": {
@@ -260,7 +278,10 @@
             "inputLabel": "Einen Tag markieren, wenn er folgendes erreicht",
             "hint": "Anteil an den Gesamtausgaben des Vormonats, 1–100%. Markierungen werden im Modus \"vs. Vormonat\" angezeigt."
           },
-          "saved": "Einstellung aktualisiert"
+          "saved": "Einstellung aktualisiert",
+          "compare": {
+            "label": "Vergleichen mit"
+          }
         }
       },
       "plannedOverview": {
@@ -448,6 +469,11 @@
         "thisYear": "Dieses Jahr",
         "previousYear": "Vorheriges Jahr"
       }
+    },
+    "addWidgetsDialog": {
+      "title": "Widgets hinzufügen",
+      "description": "Wähle die Widgets, die du deinem Dashboard hinzufügen möchtest.",
+      "allAdded": "Alle Widgets sind bereits in deinem Dashboard."
     }
   },
   "widgets": {

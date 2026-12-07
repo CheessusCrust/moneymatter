@@ -282,7 +282,8 @@
         "birthYearLabel": "Geburtsjahr",
         "birthYearPlaceholder": "z.B. 1990",
         "coastAgeLabel": "Coast-FIRE-Zielalter",
-        "coastAgePlaceholder": "z.B. 65"
+        "coastAgePlaceholder": "z.B. 65",
+        "countsRealAssets": "Reale Vermögenswerte"
       },
       "auto": "Auto",
       "perYear": "{amount}/Jahr",
@@ -654,7 +655,8 @@
       "cash": "Kontoguthaben",
       "investments": "Investments",
       "vehicles": "Fahrzeuge",
-      "ventures": "Beteiligungen"
+      "ventures": "Beteiligungen",
+      "realAssets": "Reale Vermögenswerte"
     },
     "assetFilter": {
       "all": "Alle Vermögenswerte",

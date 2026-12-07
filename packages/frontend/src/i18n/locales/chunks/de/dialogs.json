@@ -290,7 +290,9 @@
             "differentType": "Anderer Typ als diese Transaktion",
             "submit": "{count} Transaktion verknüpfen | {count} Transaktionen verknüpfen"
           }
-        }
+        },
+        "linkedAssetLabel": "Vermögenswert oder Fahrzeug",
+        "linkedAssetPlaceholder": "Wähle aus, worum es bei dieser Transaktion geht"
       },
       "refundRecordsList": {
         "filtersDialogTitle": "Filter auswählen",
@@ -503,6 +505,12 @@
           "update": "Vorlage konnte nicht aktualisiert werden. Bitte versuche es erneut.",
           "delete": "Vorlage konnte nicht gelöscht werden. Bitte versuche es erneut."
         }
+      },
+      "valuationLinked": {
+        "title": "Bewertung",
+        "description": "Diese Zeile setzt den Wert von {name}. Ihr Betrag ist die Änderung gegenüber dem vorherigen Wert und wird automatisch berechnet.",
+        "editHint": "Ändere oder lösche sie auf der Kontoseite.",
+        "openAccount": "{name} öffnen"
       }
     },
     "portfolioTransfer": {

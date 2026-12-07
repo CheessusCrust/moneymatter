@@ -64,7 +64,8 @@
       "collapseNavigation": "Navigation einklappen",
       "viaHousehold": "Geteilt über den Haushalt von {handle}",
       "sharedBy": "Geteilt von {handle}",
-      "needsReauthTooltip": "Verbindung abgelaufen. Verbinde dich erneut, um die Synchronisierung fortzusetzen."
+      "needsReauthTooltip": "Verbindung abgelaufen. Verbinde dich erneut, um die Synchronisierung fortzusetzen.",
+      "assets": "Vermögenswerte"
     }
   },
   "header": {

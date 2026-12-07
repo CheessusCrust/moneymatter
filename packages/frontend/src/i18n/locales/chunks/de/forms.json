@@ -146,7 +146,12 @@
       "notifications": {
         "success": "Erfolgreich erstellt.",
         "error": "Unerwarteter Fehler."
-      }
+      },
+      "currentValueLabel": "Aktueller Wert",
+      "currentValuePlaceholder": "Gib den aktuellen Wert ein",
+      "valueAsOfLabel": "Stand",
+      "accountCategoryDedicatedHint": "Kredite haben ein eigenes Formular auf der Kreditseite.",
+      "changeCategoryButton": "Ändern"
     },
     "directCashTransaction": {
       "methodTypes": {
@@ -244,7 +249,30 @@
       "notifications": {
         "success": "Fahrzeug hinzugefügt",
         "error": "Fahrzeug konnte nicht hinzugefügt werden"
-      }
+      },
+      "makePlaceholder": "z. B. Toyota",
+      "modelPlaceholder": "z. B. Camry",
+      "trimPlaceholder": "z. B. XLE",
+      "vehicleClassHint": "Legt die Standard-Wertverlustkurve fest. Luxusfahrzeuge verlieren am schnellsten an Wert, Trucks am langsamsten.",
+      "purchasePricePlaceholder": "z. B. 32000",
+      "purchaseHint": "Die Werteschätzung beginnt bei diesem Preis an diesem Datum.",
+      "depreciationTitle": "Wertverlust",
+      "depreciationDescription": "Wie der geschätzte Fahrzeugwert im Laufe der Zeit sinkt. Du kannst das später ändern.",
+      "presetHints": {
+        "classDefault": "Die typische Kurve für diese Fahrzeugklasse: in den ersten Jahren steil, danach flacher.",
+        "slow": "Klassenkurve, {slowPct} % langsamer. Für Modelle, die ihren Wert gut halten.",
+        "average": "Die Klassenkurve unverändert – wie bei der Klassenvoreinstellung.",
+        "fast": "Klassenkurve, {fastPct} % schneller. Für Modelle, die schnell an Wert verlieren.",
+        "custom": "Ein fester Satz pro Jahr, unabhängig von der Fahrzeugklasse."
+      },
+      "customAnnualRatePctPlaceholder": "z. B. 15",
+      "salvageFloorPctPlaceholder": "z. B. 10",
+      "salvageFloorHint": "Die Schätzung fällt nie unter diesen Anteil des Kaufpreises.",
+      "previewTitle": "Voraussichtliche Wertentwicklung",
+      "previewEmpty": "Gib den Kaufpreis ein, um zu sehen, wie sich der Wert im Laufe der Zeit verändert.",
+      "previewNeedsCustomRate": "Gib einen eigenen Wertverlustsatz zwischen 0 und 100 ein, um die Vorschau zu sehen.",
+      "previewNeedsSalvageFloor": "Setze einen Mindestrestwert zwischen 0 und 100 fest, um die Vorschau zu sehen.",
+      "currentMileageHint": "Für deine Unterlagen. Ändert den geschätzten Wert nicht."
     },
     "editVehicle": {
       "submitButton": "Speichern",
@@ -311,7 +339,20 @@
         "asOfInFuture": "Datum darf nicht in der Zukunft liegen",
         "startDateInFuture": "Das Startdatum kann nicht in der Zukunft liegen"
       },
-      "balanceExceedsPrincipalWarning": "Der offene Saldo ist höher als der ursprüngliche Kreditbetrag – bitte überprüfe diese Beträge."
+      "balanceExceedsPrincipalWarning": "Der offene Saldo ist höher als der ursprüngliche Kreditbetrag – bitte überprüfe diese Beträge.",
+      "securedByLabel": "Sicherheit",
+      "securedByPlaceholder": "Nicht verknüpft"
+    },
+    "assetPurchase": {
+      "sectionTitle": "Kaufdetails",
+      "subtitle": "Optional. Ändert weder den Wert noch deine Salden.",
+      "priceLabel": "Kaufpreis",
+      "pricePlaceholder": "Gib den Kaufpreis ein",
+      "dateLabel": "Kaufdatum",
+      "otherCostsLabel": "Andere Anschaffungskosten",
+      "otherCostsPlaceholder": "Gib andere Anschaffungskosten ein",
+      "otherCostsHint": "Gebühren, Steuern, Renovierung",
+      "collapsedHint": "Optional · Preis, Datum, andere Anschaffungskosten"
     }
   },
   "fields": {

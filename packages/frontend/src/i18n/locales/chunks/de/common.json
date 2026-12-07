@@ -96,7 +96,8 @@
       "mortgage": "Immobilienkredit",
       "overdraft": "Dispokredit",
       "crypto": "Krypto",
-      "vehicle": "Fahrzeug"
+      "vehicle": "Fahrzeug",
+      "asset": "Vermögenswert"
     },
     "paymentTypes": {
       "creditCard": "Kreditkarte",
@@ -181,7 +182,8 @@
           "partOf": "Teil einer {total}-Zahlung",
           "thisAccount": "(dieses Konto)",
           "loadError": "Diese Transaktion konnte nicht geöffnet werden. Versuche es noch einmal."
-        }
+        },
+        "valueSetTo": "Wert auf {value} festgelegt"
       }
     },
     "outOfWallet": "Extern",
@@ -272,7 +274,10 @@
       "replaceImage": "Bild ersetzen",
       "imageHint": "Wird auf deinem Gerät quadratisch zugeschnitten und auf 200×200 skaliert.",
       "imageTooLarge": "Das Bild ist nach der Skalierung immer noch über 50 KB groß. Versuche es mit einem einfacheren Bild.",
-      "imageUnreadable": "Diese Datei konnte nicht als Bild gelesen werden."
+      "imageUnreadable": "Diese Datei konnte nicht als Bild gelesen werden.",
+      "applyLogo": "Logo anwenden",
+      "previewEmpty": "Nichts ausgewählt",
+      "useEmojiAriaLabel": "{emoji} verwenden"
     },
     "iconPicker": {
       "searchPlaceholder": "Symbol suchen...",
@@ -313,6 +318,25 @@
       "shortcutHint": "oder drücke {shortcut}",
       "noImage": "Kein Bild in der Zwischenablage gefunden.",
       "readFailed": "Die Zwischenablage konnte nicht gelesen werden. Erlaube den Zugriff auf die Zwischenablage oder füge es mit der Tastenkombination ein."
+    },
+    "accountCategorySections": {
+      "everyday": {
+        "title": "Alltagsgeld",
+        "description": "Diese Konten funktionieren alle gleich. Wähle den Namen, der passt."
+      },
+      "credit": {
+        "title": "Kredit",
+        "description": "Was du schuldest, wird als Verbindlichkeit in deinem Nettovermögen gezählt."
+      },
+      "other": {
+        "title": "Sonstige Bestände",
+        "description": "Wie Alltagsgeld, aber sie können nicht Teil eines Budgets sein."
+      },
+      "owned": {
+        "title": "Dinge, die dir gehören",
+        "description": "Das funktioniert anders. Du setzt seinen Wert per Datum. Es nimmt keine Einnahmen, Ausgaben oder Umbuchungen an und wird als Reale Vermögenswerte in deinem Nettovermögen ausgewiesen.",
+        "descriptionWithVehicle": "Diese funktionieren anders. Sie nehmen keine Einnahmen, Ausgaben oder Umbuchungen an und ihr Wert verändert sich mit der Zeit: Beim Vermögenswert setzt du den Wert per Datum, beim Fahrzeug verliert es von selbst an Wert."
+      }
     }
   },
   "accountGroups": {
