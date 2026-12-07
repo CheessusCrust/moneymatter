@@ -1,0 +1,5 @@
+# Shell scripts must always be checked out with LF line endings.
+# Windows checkouts (core.autocrlf) would otherwise emit CRLF, and the
+# self-hosting Dockerfiles copy these scripts into Linux images — a CRLF
+# shebang or a trailing \r on `then`/`fi` breaks them at build/run time.
+*.sh text eol=lf
