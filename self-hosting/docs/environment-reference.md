@@ -165,7 +165,9 @@ which turns on five things:
   hosted service the app refuses private addresses (`localhost`, `192.168.x.x`,
   and so on), because there they could only be someone probing the server it
   runs on. On your own stack that restriction is lifted, so you can use a model
-  running on your machine or elsewhere on your LAN.
+  running on your machine or elsewhere on your LAN. If the server runs in Docker
+  on the same machine as MoneyMatter, reach it via `host.docker.internal` — see
+  [local-ai-models.md](local-ai-models.md).
 - **Restoring a backup fills in price history.** After a restore, your stocks
   and crypto get their past prices fetched again, so charts and past valuations
   look right instead of starting from the restore date.

@@ -328,7 +328,9 @@ Let's Encrypt problems, and more – are covered in
   your own network (the hosted service only allows public addresses), and
   restoring a backup fetches your stocks' and crypto's past prices again so
   charts cover their full history. See
-  [environment-reference.md](environment-reference.md#set-for-you).
+  [environment-reference.md](environment-reference.md#set-for-you); for wiring
+  up a model server on the same machine, start with
+  [local-ai-models.md](local-ai-models.md).
 - **Runtime-configurable frontend image.** The published frontend image reads
   its config from env at container start (writing `window.__APP_CONFIG__` and
   rendering the CSP), so analytics keys, API target, and CSP hosts change with
