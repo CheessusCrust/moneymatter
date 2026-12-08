@@ -1,57 +1,43 @@
 {
-  "accounts": {
-    "title": "Konten",
-    "createAccount": "Konto erstellen",
-    "createVehicle": "Fahrzeug hinzufügen",
-    "actionsMenu": "Kontenaktionen",
-    "sections": {
-      "archived": "Archiviert",
-      "manual": "Manuelle Konten",
-      "sharedWithMe": "Mit mir geteilt",
-      "vehicles": "Fahrzeuge",
-      "bankConnections": "Bankverbindungen",
-      "assets": "Vermögenswerte"
-    },
-    "empty": {
-      "title": "Noch keine Konten",
-      "description": "Verbinde deine Bank oder erstelle ein manuelles Konto, um deine Finanzen, Kontostände und Transaktionen zu verfolgen.",
-      "connectBank": "Bankkonto verbinden",
-      "createManual": "Manuelles Konto erstellen"
-    },
-    "overview": {
-      "totalBalance": "Gesamtsaldo",
-      "assets": "Vermögenswerte",
-      "liabilities": "Verbindlichkeiten",
-      "vehicles": "Fahrzeuge",
-      "projected": "Prognostiziert {amount} · {count} geplanter Eintrag bis {date} | Prognostiziert {amount} · {count} geplante Einträge bis {date}",
-      "realAssets": "Reale Vermögenswerte"
-    },
-    "sharedBy": "Geteilt von {handle}",
-    "viaHousehold": "Geteilt über den Haushalt von {handle}",
-    "connect": "Verbinden",
-    "connectBank": "Bank verbinden",
-    "noBanksConnected": "Noch keine Banken verbunden – Verbinde eine, um Kontostände automatisch zu synchronisieren.",
-    "reconnect": "Erneut verbinden",
-    "manageConnection": "Verbindung verwalten",
-    "accountsCount": "{count} Konto | {count} Konten",
-    "inGroupSubtitle": "in {name}",
-    "sort": {
-      "auto": "Auto",
-      "name": "Name",
-      "balance": "Kontostand",
-      "ariaLabel": "Konten sortieren",
-      "direction": {
-        "aToZ": "A bis Z",
-        "zToA": "Z bis A",
-        "highestFirst": "Höchste zuerst",
-        "lowestFirst": "Niedrigste zuerst"
-      }
-    },
-    "status": {
-      "active": "Aktiv",
-      "expiringSoon": "Läuft bald ab",
-      "expired": "Abgelaufen"
-    },
-    "addAsset": "Vermögenswert hinzufügen"
-  }
+  "accounts.title": "Konten",
+  "accounts.createAccount": "Konto erstellen",
+  "accounts.createVehicle": "Fahrzeug hinzufügen",
+  "accounts.actionsMenu": "Kontenaktionen",
+  "accounts.sections.archived": "Archiviert",
+  "accounts.sections.manual": "Manuelle Konten",
+  "accounts.sections.sharedWithMe": "Mit mir geteilt",
+  "accounts.sections.vehicles": "Fahrzeuge",
+  "accounts.sections.bankConnections": "Bankverbindungen",
+  "accounts.sections.assets": "Vermögenswerte",
+  "accounts.empty.title": "Noch keine Konten",
+  "accounts.empty.description": "Verbinde deine Bank oder erstelle ein manuelles Konto, um deine Finanzen, Kontostände und Transaktionen zu verfolgen.",
+  "accounts.empty.connectBank": "Bankkonto verbinden",
+  "accounts.empty.createManual": "Manuelles Konto erstellen",
+  "accounts.overview.totalBalance": "Gesamtsaldo",
+  "accounts.overview.assets": "Vermögenswerte",
+  "accounts.overview.liabilities": "Verbindlichkeiten",
+  "accounts.overview.vehicles": "Fahrzeuge",
+  "accounts.overview.projected": "Prognostiziert {amount} · {count} geplanter Eintrag bis {date} | Prognostiziert {amount} · {count} geplante Einträge bis {date}",
+  "accounts.overview.realAssets": "Reale Vermögenswerte",
+  "accounts.sharedBy": "Geteilt von {handle}",
+  "accounts.viaHousehold": "Geteilt über den Haushalt von {handle}",
+  "accounts.connect": "Verbinden",
+  "accounts.connectBank": "Bank verbinden",
+  "accounts.noBanksConnected": "Noch keine Banken verbunden – Verbinde eine, um Kontostände automatisch zu synchronisieren.",
+  "accounts.reconnect": "Erneut verbinden",
+  "accounts.manageConnection": "Verbindung verwalten",
+  "accounts.accountsCount": "{count} Konto | {count} Konten",
+  "accounts.inGroupSubtitle": "in {name}",
+  "accounts.sort.auto": "Auto",
+  "accounts.sort.name": "Name",
+  "accounts.sort.balance": "Kontostand",
+  "accounts.sort.ariaLabel": "Konten sortieren",
+  "accounts.sort.direction.aToZ": "A bis Z",
+  "accounts.sort.direction.zToA": "Z bis A",
+  "accounts.sort.direction.highestFirst": "Höchste zuerst",
+  "accounts.sort.direction.lowestFirst": "Niedrigste zuerst",
+  "accounts.status.active": "Aktiv",
+  "accounts.status.expiringSoon": "Läuft bald ab",
+  "accounts.status.expired": "Abgelaufen",
+  "accounts.addAsset": "Vermögenswert hinzufügen"
 }
